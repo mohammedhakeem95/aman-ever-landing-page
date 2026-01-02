@@ -1,0 +1,7 @@
+{
+  "name": "Aman Ever Medical Landing Page",
+  "description": "A comprehensive RTL Arabic medical application landing page featuring hero sliders, service grids, and network listings.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
